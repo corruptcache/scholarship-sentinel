@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-11-27 22:17:25 UTC
+Last updated: 2026-12-01 04:08:51 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -8,6 +8,7 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
+| [Michele M. & Ross M. Annable Scholarship](https://cpcc.academicworks.com/opportunities/11354) | Varies | 12/02/2026 |
 | [American Schlafhorst Foundation Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11132) | Varies | 01/31/2027 |
 | [American Society of Highway Engineers Scholarship](https://cpcc.academicworks.com/opportunities/11584) | Varies | 01/31/2027 |
 | [Bank of America Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11407) | Varies | 01/31/2027 |
@@ -167,7 +168,6 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Red Wood Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11453) | Varies | N/A |
 | [Ricky Hendrick Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11406) | Varies | N/A |
 | [Bryan Bailey Pigg Memorial Scholarship](https://cpcc.academicworks.com/opportunities/11562) | Varies | N/A |
-| [Charlotte Area Hotel Association Scholarship](https://cpcc.academicworks.com/opportunities/11612) | Varies | N/A |
 
 ## CPCC-External
 
@@ -361,8 +361,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Juris Master General Scholarships](https://fsu.academicworks.com/opportunities/43073) | Varies | 11/29/2026 |
-| [College of Arts and Sciences Study Abroad Awards - Summer Semester Abroad](https://fsu.academicworks.com/opportunities/43754) | $4,000 | 11/30/2026 |
 | [International Programs Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/43621) | Varies | 12/30/2026 |
 | [Ralph Kaul Fund in Applied Economics](https://fsu.academicworks.com/opportunities/35301) | Varies | 12/31/2026 |
 | [A. Pauline "Polly" Shelley Endowment - Summer Application](https://fsu.academicworks.com/opportunities/43208) | Varies | 02/01/2027 |
@@ -412,6 +410,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [V. B. Culpepper Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/41120) | Varies | 02/01/2027 |
 | [Winter Haven Hospital Foundation Nursing Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/41569) | $6,500 | 02/01/2027 |
 | [Wylie and Robyn Green Scholarship in Nursing - Summer Application](https://fsu.academicworks.com/opportunities/40996) | Varies | 02/01/2027 |
+| [Marvin B. Overby Memorial Scholarship](https://fsu.academicworks.com/opportunities/43455) | Varies | 02/15/2027 |
 | [Ralph Kaul Fund in Applied Economics](https://fsu.academicworks.com/opportunities/35390) | Varies | 04/03/2027 |
 
 ## Fay Tech
@@ -608,12 +607,21 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Aidan M. Dunne Endowed Scholarship for Accounting Students](https://sfsu.academicworks.com/opportunities/23938) | $1,000 | 11/30/2026 |
-| [Paul Wiese Memorial Scholarship](https://sfsu.academicworks.com/opportunities/23874) | $2,500.00 | 11/30/2026 |
-| [The ASCEND Scholarship](https://sfsu.academicworks.com/opportunities/23882) | $1,000 | 11/30/2026 |
-| [Academic Excellence Scholarship for San Francisco State Scholars Program in Accounting](https://sfsu.academicworks.com/opportunities/23865) | $1,000.00 | 11/30/2026 |
-| [Mary M. Geong Endowed Scholarship in Accounting](https://sfsu.academicworks.com/opportunities/23899) | $500 | 11/30/2026 |
-| [The National Association of Black Accountants (NABA) Scholarship](https://sfsu.academicworks.com/opportunities/23392) | $1,000 | 11/30/2026 |
+| [Associated Students/Angela Bukle Memorial Scholarship](https://sfsu.academicworks.com/opportunities/22268) | $1,500.00 | 01/31/2027 |
+| [Associated Students/Delmy Rodriguez Memorial Scholarship](https://sfsu.academicworks.com/opportunities/22474) | $1,500.00 | 01/31/2027 |
+| [Associated Students/Dr. John Irwin Memorial Scholarship](https://sfsu.academicworks.com/opportunities/22475) | $1,500.00 | 01/31/2027 |
+| [Associated Students/Jack Adams Memorial Scholarship](https://sfsu.academicworks.com/opportunities/22479) | $1,500.00 | 01/31/2027 |
+| [Associated Students/Jenny Low Chang Memorial Scholarship](https://sfsu.academicworks.com/opportunities/22835) | $1,500.00 | 01/31/2027 |
+| [College of Business/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22480) | $1,500.00 | 01/31/2027 |
+| [College of Education/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22483) | $1,500.00 | 01/31/2027 |
+| [College of Ethnic Studies/ Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22542) | $1,500.00 | 01/31/2027 |
+| [College of Health and Social Science/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22491) | $1,500.00 | 01/31/2027 |
+| [College of Liberal and Creative Arts/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/23122) | $1,500.00 | 01/31/2027 |
+| [College of Science and Engineering/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22493) | $1,500.00 | 01/31/2027 |
+| [Graduate Student/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/23106) | $1,500.00 | 01/31/2027 |
+| [International Student/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22495) | $1,500.00 | 01/31/2027 |
+| [Single Parent/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/23115) | $1,500.00 | 01/31/2027 |
+| [Students with Disabilities/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/23100) | $1,500.00 | 01/31/2027 |
 | [Marcyliena Morgan Student Fund](https://sfsu.academicworks.com/opportunities/23911) | $500 to $1,000 | 03/19/2027 |
 | [Graduate Equity Fellowship Program](https://sfsu.academicworks.com/opportunities/23756) | Up to $3,500 Masters; $5,000 Doctoral | 05/21/2027 |
 | [Bacigalupi University Scholarship](https://sfsu.academicworks.com/opportunities/22593) | $5,992.00 | N/A |
@@ -643,21 +651,6 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Ekaterini Vitale Scholarship Fund in Modern Greek Studies](https://sfsu.academicworks.com/opportunities/7062) | up to $1000 | N/A |
 | [Sara Ruth Prize - English](https://sfsu.academicworks.com/opportunities/7632) | varies | N/A |
 | [Psychology Department Scholarship](https://sfsu.academicworks.com/opportunities/6285) | varies | N/A |
-| [Linda Leary Reliable Caregivers Nursing Scholarship](https://sfsu.academicworks.com/opportunities/7353) | $1,250.00 | N/A |
-| [Hearth Homes Inclusive Design Scholarship](https://sfsu.academicworks.com/opportunities/7963) | $5,000 | N/A |
-| [Jeff Clavin Memorial Scholarship](https://sfsu.academicworks.com/opportunities/7848) | Varies | N/A |
-| [SKAL International Scholarship](https://sfsu.academicworks.com/opportunities/8348) | $1,000.00 | N/A |
-| [Kimball L. Hamberger Scholarship](https://sfsu.academicworks.com/opportunities/8233) | $300.00 | N/A |
-| [Shenson Foundation Award](https://sfsu.academicworks.com/opportunities/8115) | up to $1500 | N/A |
-| [Society for Classical and Comparative Studies Travel Scholarship](https://sfsu.academicworks.com/opportunities/7620) | $750.00 | N/A |
-| [Dr. Gloria M. Hing Scholarship](https://sfsu.academicworks.com/opportunities/8186) | $743 | N/A |
-| [Hysinger Award](https://sfsu.academicworks.com/opportunities/8427) | $2,000.00 | N/A |
-| [Community Service Student Awards - Student Awards for Excellence in Community Engagement](https://sfsu.academicworks.com/opportunities/7312) | $350.00 | N/A |
-| [Community Service Student Awards - Student Awards for Excellence in Service Learning](https://sfsu.academicworks.com/opportunities/1498) | $350.00 | N/A |
-| [Boundaries of Life Scholarship](https://sfsu.academicworks.com/opportunities/8867) | $7,000.00 | N/A |
-| [Abel/Kolterman Scholarship](https://sfsu.academicworks.com/opportunities/1414) | varies | N/A |
-| [William L. Neer Scholarship](https://sfsu.academicworks.com/opportunities/8816) | varies | N/A |
-| [San Francisco Chapter Society for Technical Communication Scholarship for TPW Students](https://sfsu.academicworks.com/opportunities/8597) | up to $500 | N/A |
 
 ## SFSU-External
 
@@ -784,9 +777,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Leslie Geraldine Sherman Memorial Scholarship](https://vt.academicworks.com/opportunities/75580) | Varies | 11/30/2026 |
-| [Paul L. & Lynne Taylor Knox Study Abroad Scholarship](https://vt.academicworks.com/opportunities/75582) | Varies | 11/30/2026 |
-| [Skelton Honors Scholarship](https://vt.academicworks.com/opportunities/75584) | Varies | 11/30/2026 |
 | [MIT Scholars](https://vt.academicworks.com/opportunities/66663) | Varies | 12/01/2026 |
 | [Global Education Office (GEO) Scholarship Application](https://vt.academicworks.com/opportunities/75713) | Varies | 12/06/2026 |
 | [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) | Varies | 12/10/2026 |
