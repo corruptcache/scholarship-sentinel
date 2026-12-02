@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-01 04:08:51 UTC
+Last updated: 2026-12-02 11:58:28 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -9,6 +9,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | Name | Amount | Deadline |
 |------|--------|----------|
 | [Michele M. & Ross M. Annable Scholarship](https://cpcc.academicworks.com/opportunities/11354) | Varies | 12/02/2026 |
+| [James & Stella Alexander Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11337) | Varies | 12/02/2026 |
 | [American Schlafhorst Foundation Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11132) | Varies | 01/31/2027 |
 | [American Society of Highway Engineers Scholarship](https://cpcc.academicworks.com/opportunities/11584) | Varies | 01/31/2027 |
 | [Bank of America Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11407) | Varies | 01/31/2027 |
@@ -251,7 +252,7 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [The Honors College Scholarship for International Students](https://ecu.academicworks.com/opportunities/37412) | Varies | 12/01/2026 |
+| [The McMahon Distinguished Professor Scholarship to Study in Madrid and Buenos Aries](https://ecu.academicworks.com/opportunities/39040) | Varies | 12/10/2026 |
 | [The Academic Scholarship Pool](https://ecu.academicworks.com/opportunities/38301) | $1,000 | 01/15/2027 |
 | [The Access Scholarship (R)](https://ecu.academicworks.com/opportunities/38305) | $20,000 over 4 years | 01/15/2027 |
 | [The AJ Threewitts Family Scholarship](https://ecu.academicworks.com/opportunities/36349) | Varies | 01/15/2027 |
@@ -411,6 +412,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Winter Haven Hospital Foundation Nursing Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/41569) | $6,500 | 02/01/2027 |
 | [Wylie and Robyn Green Scholarship in Nursing - Summer Application](https://fsu.academicworks.com/opportunities/40996) | Varies | 02/01/2027 |
 | [Marvin B. Overby Memorial Scholarship](https://fsu.academicworks.com/opportunities/43455) | Varies | 02/15/2027 |
+| [Carl and JoAnn Blackwell Scholarship Fund for International Studies](https://fsu.academicworks.com/opportunities/41171) | Varies | 02/26/2027 |
 | [Ralph Kaul Fund in Applied Economics](https://fsu.academicworks.com/opportunities/35390) | Varies | 04/03/2027 |
 
 ## Fay Tech
@@ -546,56 +548,56 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Armand Cooke Industrial Design Student Fund Scholarship](https://ncsu.academicworks.com/opportunities/135742) | $0.00 | N/A |
-| [1976 Alumnus Accounting Scholarship](https://ncsu.academicworks.com/opportunities/187262) | Varies | N/A |
-| [ADAMA Scholarship](https://ncsu.academicworks.com/opportunities/183006) | Varies | N/A |
-| [Advanced Textiles Association Extraordinary Opportunity Schp](https://ncsu.academicworks.com/opportunities/183788) | Varies | N/A |
-| [Ajinomoto Health and Nutrition North America Scholarship](https://ncsu.academicworks.com/opportunities/187417) | Varies | N/A |
-| [Albert Gee Willcox Jr. Memorial Agricultural Scholarship](https://ncsu.academicworks.com/opportunities/183744) | Varies | N/A |
-| [Albert Weaver III Scholarship in ISE](https://ncsu.academicworks.com/opportunities/185889) | Varies | N/A |
-| [Allen Scholarship](https://ncsu.academicworks.com/opportunities/187584) | Varies | N/A |
-| [Alvin and Eleanore Myrick Scholarship](https://ncsu.academicworks.com/opportunities/184596) | Varies | N/A |
-| [Amy & Rodney Isenhour Scholarship](https://ncsu.academicworks.com/opportunities/187045) | Varies | N/A |
-| [Anderson Marlowe III Family Extraordinary Opportunity Scholarship](https://ncsu.academicworks.com/opportunities/186846) | Varies | N/A |
-| [Angel Family Foundation Scholarship](https://ncsu.academicworks.com/opportunities/185665) | Varies | N/A |
-| [Ann Bumgardner and Myrtle Bumgardner Scholarship](https://ncsu.academicworks.com/opportunities/185509) | varies | N/A |
-| [Anne-Marie and Chris Olinger CSC Scholarship](https://ncsu.academicworks.com/opportunities/183969) | Varies | N/A |
-| [Annette and Steven McBrayer Scholarship](https://ncsu.academicworks.com/opportunities/183223) | Varies | N/A |
-| [Apollo Chemical Textile Scholarship](https://ncsu.academicworks.com/opportunities/187093) | Varies | N/A |
-| [Arlan Thomas Brady Scholarship in Mechanical and Aerospace Engineering](https://ncsu.academicworks.com/opportunities/183403) | Varies | N/A |
-| [Armstrong Family Animal Science Scholarship](https://ncsu.academicworks.com/opportunities/183335) | Varies | N/A |
-| [Arthur H. Rogers Scholarship Endowment](https://ncsu.academicworks.com/opportunities/187237) | Varies | N/A |
-| [Aurora R. de Zarate Scholarship](https://ncsu.academicworks.com/opportunities/184175) | Varies | N/A |
-| [AWM Attaviti Scholarship Endowment](https://ncsu.academicworks.com/opportunities/183963) | Varies | N/A |
-| [B. Frank Lewis Scholarship](https://ncsu.academicworks.com/opportunities/183053) | Varies | N/A |
-| [Baird Family Scholarship Endowment](https://ncsu.academicworks.com/opportunities/185088) | Varies | N/A |
-| [Banixx Horse & Pet Care Graduate Award](https://ncsu.academicworks.com/opportunities/185530) | Varies | N/A |
-| [Barbara and Curtis Freeze Marching Band Scholarship Endowment](https://ncsu.academicworks.com/opportunities/184522) | Varies | N/A |
-| [Barrangou Undergraduate Wolfpack Endowed Scholarship](https://ncsu.academicworks.com/opportunities/183912) | Varies | N/A |
-| [Beam Construction Company Scholarship Endowment](https://ncsu.academicworks.com/opportunities/183255) | Varies | N/A |
-| [Beth and Joey Smith Scholarship](https://ncsu.academicworks.com/opportunities/186795) | varies | N/A |
-| [Bette and Mez Lubischer Scholarship](https://ncsu.academicworks.com/opportunities/187003) | Varies | N/A |
-| [Bette and Mez Lubischer Scholarship Endowment](https://ncsu.academicworks.com/opportunities/186762) | varies | N/A |
-| [Blue Bell Pioneer Scholarship](https://ncsu.academicworks.com/opportunities/185893) | Varies | N/A |
-| [Bob Davis Scholarship](https://ncsu.academicworks.com/opportunities/186321) | Varies | N/A |
-| [Bourne Family Extraordinary Opportunity Scholarship Endowment](https://ncsu.academicworks.com/opportunities/185841) | Varies | N/A |
-| [Brad and Anna Sullivan Family Scholarship](https://ncsu.academicworks.com/opportunities/183531) | Varies | N/A |
-| [Brian Higgins Family Scholarship](https://ncsu.academicworks.com/opportunities/187091) | Varies | N/A |
-| [BridgePoint Scholarship](https://ncsu.academicworks.com/opportunities/185073) | Varies | N/A |
-| [Brighter Futures Extraordinary Opportunity Scholarship Endowment](https://ncsu.academicworks.com/opportunities/187390) | Varies | N/A |
-| [Briton and Gladys LeCompte Natural Resources Scholarship](https://ncsu.academicworks.com/opportunities/184346) | Varies | N/A |
-| [Brooke Wilner Scholarship for Benjamin Franklin Scholars](https://ncsu.academicworks.com/opportunities/187788) | Varies | N/A |
-| [Brotherton Family CALS Scholarship Endowment](https://ncsu.academicworks.com/opportunities/183613) | Varies | N/A |
-| [Bryan and Kellie Huffman Family Scholarship](https://ncsu.academicworks.com/opportunities/186101) | $1,625.00 | N/A |
-| [Buckless Thacker Family Scholarship Endowment](https://ncsu.academicworks.com/opportunities/184307) | Varies | N/A |
-| [Burke Endowment](https://ncsu.academicworks.com/opportunities/184285) | Varies | N/A |
-| [Burke Endowment 2](https://ncsu.academicworks.com/opportunities/185393) | Varies | N/A |
-| [Calabrese Scholarship](https://ncsu.academicworks.com/opportunities/186842) | Varies | N/A |
-| [Cammarene-Wessel CALS Scholarship Honoring CALS Advancement Endowment](https://ncsu.academicworks.com/opportunities/187379) | Varies | N/A |
-| [Carnell "Nelly" Griffin Never Quit Scholarship](https://ncsu.academicworks.com/opportunities/185355) | Varies | N/A |
-| [Carole & Robert Forloines Extraordinary Opportunity Scholarship Endowment](https://ncsu.academicworks.com/opportunities/183231) | Varies | N/A |
-| [Carolinas Community College Transfer Scholarship Endowment](https://ncsu.academicworks.com/opportunities/186695) | Varies | N/A |
-| [Carter Family Textile Pioneer Scholarship](https://ncsu.academicworks.com/opportunities/183740) | Varies | N/A |
+| [1976 Alumnus Accounting Scholarship](https://ncsu.academicworks.com/opportunities/187262) | Varies | 08/01/2027 |
+| [1LT Donald E. Heggan Endowed Memorial Scholarship for Veterans](https://ncsu.academicworks.com/opportunities/183633) | Varies | 08/01/2027 |
+| [A. Gordon and Patricia L. Neville Animal Science Scholarship](https://ncsu.academicworks.com/opportunities/184931) | varies | 08/01/2027 |
+| [A. J. Haynes Scholarship](https://ncsu.academicworks.com/opportunities/184695) | varies | 08/01/2027 |
+| [A. M. Fountain Award](https://ncsu.academicworks.com/opportunities/183380) | Varies | 08/01/2027 |
+| [A. Tab Williams, Jr. Endowed Scholarship](https://ncsu.academicworks.com/opportunities/183355) | varies | 08/01/2027 |
+| [A.B. Parker, Jr. / Parker's Landscape Services Agricultural Institute Scholarship](https://ncsu.academicworks.com/opportunities/184879) | varies | 08/01/2027 |
+| [A.G. Raymond Forest Products Scholarship](https://ncsu.academicworks.com/opportunities/187517) | varies | 08/01/2027 |
+| [ACS-Hach Land Grant Scholarship--A](https://ncsu.academicworks.com/opportunities/187443) | Varies | 08/01/2027 |
+| [ACS-Hach Land Grant Scholarship--B](https://ncsu.academicworks.com/opportunities/186503) | $0.00 | 08/01/2027 |
+| [Adam Brent Jackson Memorial Scholarship](https://ncsu.academicworks.com/opportunities/185842) | varies | 08/01/2027 |
+| [ADAMA Scholarship](https://ncsu.academicworks.com/opportunities/183006) | Varies | 08/01/2027 |
+| [Adama Tyndle Washington Undergraduate Scholarship](https://ncsu.academicworks.com/opportunities/187272) | Varies | 08/01/2027 |
+| [Adams Oldcastle Werner-McQueen Architecture Scholarship Endowment](https://ncsu.academicworks.com/opportunities/183034) | Varies | 08/01/2027 |
+| [Adrianna Grant Kirkman Scholarship](https://ncsu.academicworks.com/opportunities/183842) | Varies | 08/01/2027 |
+| [Advanced Textiles Association Extraordinary Opportunity Schp](https://ncsu.academicworks.com/opportunities/183788) | Varies | 08/01/2027 |
+| [Advancing Careers in Education Scholarship (ACE)](https://ncsu.academicworks.com/opportunities/183981) | Varies | 08/01/2027 |
+| [AgCarolina Farm Credit](https://ncsu.academicworks.com/opportunities/185172) | $13,750.00 | 08/01/2027 |
+| [Agnes and Ed Weisiger Scholarship](https://ncsu.academicworks.com/opportunities/183058) | Varies | 08/01/2027 |
+| [Agnes H. & Sarah L. Browning Scholarship in Civil Engineering](https://ncsu.academicworks.com/opportunities/186961) | Varies | 08/01/2027 |
+| [Agribusiness Club Scholarship Honoring Bob Usry](https://ncsu.academicworks.com/opportunities/182968) | varies | 08/01/2027 |
+| [Agricultural Institute Alumni Scholarship](https://ncsu.academicworks.com/opportunities/185174) | varies | 08/01/2027 |
+| [Agricultural Institute Club Scholarship](https://ncsu.academicworks.com/opportunities/185951) | varies | 08/01/2027 |
+| [Agricultural Institute Scholarship Endowment](https://ncsu.academicworks.com/opportunities/184419) | varies | 08/01/2027 |
+| [Agronomy Club Scholarship](https://ncsu.academicworks.com/opportunities/183626) | increments of $250 | 08/01/2027 |
+| [AgSouth Farm Credit Scholarship](https://ncsu.academicworks.com/opportunities/185215) | varies | 08/01/2027 |
+| [Ajinomoto Health and Nutrition North America Scholarship](https://ncsu.academicworks.com/opportunities/187417) | Varies | 08/01/2027 |
+| [Alamance Kennel Club Scholarship](https://ncsu.academicworks.com/opportunities/183061) | Varies | 08/01/2027 |
+| [Alan and Teresa Icenhour Scholarship in Nuclear Engineering Endowment](https://ncsu.academicworks.com/opportunities/186843) | $2,605.00 | 08/01/2027 |
+| [Alan and Theresa Stone Scholarship Endowment in Civil, Construction, and Environmental Engineering](https://ncsu.academicworks.com/opportunities/184782) | Varies | 08/01/2027 |
+| [Alan Boe Beavers Memorial Scholarship](https://ncsu.academicworks.com/opportunities/185887) | varies | 08/01/2027 |
+| [Alan D. Metts Memorial Scholarship](https://ncsu.academicworks.com/opportunities/185858) | Varies | 08/01/2027 |
+| [Albany International Corporation Scholarship](https://ncsu.academicworks.com/opportunities/187519) | Varies | 08/01/2027 |
+| [Albert Gee Willcox Jr. Memorial Agricultural Scholarship](https://ncsu.academicworks.com/opportunities/183744) | Varies | 08/01/2027 |
+| [Albert Weaver III Scholarship in ISE](https://ncsu.academicworks.com/opportunities/185889) | Varies | 08/01/2027 |
+| [Albright and Wilson Americas Scholarship](https://ncsu.academicworks.com/opportunities/186783) | Varies | 08/01/2027 |
+| [Alby Rose Marching Band Scholarship](https://ncsu.academicworks.com/opportunities/184525) | Varies | 08/01/2027 |
+| [Alexander Lee Stuber Memorial Scholarship](https://ncsu.academicworks.com/opportunities/186318) | Varies | 08/01/2027 |
+| [Alfred Edward Jenkins Scholarship](https://ncsu.academicworks.com/opportunities/185427) | Varies | 08/01/2027 |
+| [Alfred J. Stamm Scholarship](https://ncsu.academicworks.com/opportunities/187145) | varies | 08/01/2027 |
+| [Alfred Kay Leach Memorial Scholarship](https://ncsu.academicworks.com/opportunities/185709) | varies | 08/01/2027 |
+| [Allen and Ruth Partin Scholarship](https://ncsu.academicworks.com/opportunities/184194) | varies | 08/01/2027 |
+| [Allen Beals and Herman Sampson Agricultural Institute Scholarship](https://ncsu.academicworks.com/opportunities/184788) | varies | 08/01/2027 |
+| [Allen F. and Beverly J. Gant Scholarship](https://ncsu.academicworks.com/opportunities/184637) | Varies | 08/01/2027 |
+| [Allen Jefferson and Frances Stalvey Fuller Scholarship](https://ncsu.academicworks.com/opportunities/184476) | Varies | 08/01/2027 |
+| [Allen Scholarship](https://ncsu.academicworks.com/opportunities/187584) | Varies | 08/01/2027 |
+| [Allsbrook Family Scholarship](https://ncsu.academicworks.com/opportunities/186192) | Varies | 08/01/2027 |
+| [Alonzo Aldrich Endowed Scholarship](https://ncsu.academicworks.com/opportunities/186928) | Varies | 08/01/2027 |
+| [Alpha Pi Mu/Franklin, Kenneth D. Outstanding Sophomore Scholarship](https://ncsu.academicworks.com/opportunities/185486) | Varies | 08/01/2027 |
+| [Altria Agricultural Institute Award of Excellence Scholarship](https://ncsu.academicworks.com/opportunities/185502) | varies | 08/01/2027 |
 
 ## NC State-Flexible
 
@@ -622,9 +624,10 @@ This page contains all currently live scholarships detected by the sentinel.
 | [International Student/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/22495) | $1,500.00 | 01/31/2027 |
 | [Single Parent/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/23115) | $1,500.00 | 01/31/2027 |
 | [Students with Disabilities/Associated Students Scholarship](https://sfsu.academicworks.com/opportunities/23100) | $1,500.00 | 01/31/2027 |
+| [Student Enrichment Opportunities (SEO) Undergraduate (Jr/Sr) Fellowship Award](https://sfsu.academicworks.com/opportunities/23949) | Varies: Approximately $10,000/academic year, paid out in monthly stipend payments plus in-state tuition waiver | 02/12/2027 |
+| [Student Enrichment Opportunities (SEO) Masters Fellowship Award](https://sfsu.academicworks.com/opportunities/23947) | ~$20,000 annually + waiver for in-state tuition | 03/12/2027 |
 | [Marcyliena Morgan Student Fund](https://sfsu.academicworks.com/opportunities/23911) | $500 to $1,000 | 03/19/2027 |
 | [Graduate Equity Fellowship Program](https://sfsu.academicworks.com/opportunities/23756) | Up to $3,500 Masters; $5,000 Doctoral | 05/21/2027 |
-| [Bacigalupi University Scholarship](https://sfsu.academicworks.com/opportunities/22593) | $5,992.00 | N/A |
 | [Ginwala Family Music Endowment Fund](https://sfsu.academicworks.com/opportunities/23536) | Varies | N/A |
 | [Pone Forgivable Loan/Scholarship](https://sfsu.academicworks.com/opportunities/22647) | varies | N/A |
 | [Robert L. Liu Family Endowment:French Language and Culture Proficiency Award](https://sfsu.academicworks.com/opportunities/23275) | $750.00 | N/A |
@@ -651,6 +654,11 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Ekaterini Vitale Scholarship Fund in Modern Greek Studies](https://sfsu.academicworks.com/opportunities/7062) | up to $1000 | N/A |
 | [Sara Ruth Prize - English](https://sfsu.academicworks.com/opportunities/7632) | varies | N/A |
 | [Psychology Department Scholarship](https://sfsu.academicworks.com/opportunities/6285) | varies | N/A |
+| [Linda Leary Reliable Caregivers Nursing Scholarship](https://sfsu.academicworks.com/opportunities/7353) | $1,250.00 | N/A |
+| [Hearth Homes Inclusive Design Scholarship](https://sfsu.academicworks.com/opportunities/7963) | $5,000 | N/A |
+| [Jeff Clavin Memorial Scholarship](https://sfsu.academicworks.com/opportunities/7848) | Varies | N/A |
+| [SKAL International Scholarship](https://sfsu.academicworks.com/opportunities/8348) | $1,000.00 | N/A |
+| [Kimball L. Hamberger Scholarship](https://sfsu.academicworks.com/opportunities/8233) | $300.00 | N/A |
 
 ## SFSU-External
 
@@ -721,6 +729,12 @@ This page contains all currently live scholarships detected by the sentinel.
 | Name | Amount | Deadline |
 |------|--------|----------|
 | [Graduation & Retention Network Student Fund](https://sc.academicworks.com/opportunities/12400) | Varies | 12/04/2026 |
+| [Gamecock Veterans: Salute to Service](https://sc.academicworks.com/opportunities/12680) | $500 | 03/15/2027 |
+| [Gamecock Veterans: The John Henry Mitchell Endowment Fund for US Veterans](https://sc.academicworks.com/opportunities/13784) | $1,000.00 | 03/15/2027 |
+| [Gamecock Veterans: The W. Jerry Leake and Mary H. Eloise Leake Scholarship](https://sc.academicworks.com/opportunities/13041) | $600 | 03/15/2027 |
+| [LGBTQ+ Alumni Council Inclusive Excellence Scholarship Fund](https://sc.academicworks.com/opportunities/13245) | $500.00 | 03/15/2027 |
+| [Richard T. Greener Scholarship](https://sc.academicworks.com/opportunities/12990) | $2000 | 03/15/2027 |
+| [USC Alumni Association Legacy Scholarship](https://sc.academicworks.com/opportunities/12769) | $500 | 04/01/2027 |
 | [Graduation & Retention Network Student Fund](https://sc.academicworks.com/opportunities/12553) | Varies | 05/07/2027 |
 | [John H. Fain Computer Science Scholarship](https://sc.academicworks.com/opportunities/13637) | Varies | 06/01/2027 |
 | [Senator John G. Blackmon Mechanical Engineering Scholarship](https://sc.academicworks.com/opportunities/13641) | Varies | 06/01/2027 |
@@ -766,18 +780,11 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Anne D. and James B. Morrison Law Scholarship Fund](https://sc.academicworks.com/opportunities/1185) | Varies | N/A |
 | [Annette and Stephen Francis Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1740) | Varies | N/A |
 | [Anonymous Donor 50 Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1188) | Varies | N/A |
-| [Anthony Raymond Memorial Scholarship](https://sc.academicworks.com/opportunities/1191) | Varies | N/A |
-| [Art Gregory Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1194) | Varies | N/A |
-| [Arthur B. Custy Memorial Fund](https://sc.academicworks.com/opportunities/1197) | Varies | N/A |
-| [Barney O. Smith National Trial Competition Award](https://sc.academicworks.com/opportunities/1200) | Varies | N/A |
-| [Bernie and Bobby Hood Academic Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1203) | Varies | N/A |
-| [Billy C. Coleman Scholarship Endowment Fund](https://sc.academicworks.com/opportunities/1206) | Varies | N/A |
 
 ## VT
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [MIT Scholars](https://vt.academicworks.com/opportunities/66663) | Varies | 12/01/2026 |
 | [Global Education Office (GEO) Scholarship Application](https://vt.academicworks.com/opportunities/75713) | Varies | 12/06/2026 |
 | [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) | Varies | 12/10/2026 |
 | [The Virginia Tech Tribal Match Scholarship](https://vt.academicworks.com/opportunities/60463) | Varies | 12/31/2026 |
