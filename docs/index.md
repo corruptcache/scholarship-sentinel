@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-02 11:58:28 UTC
+Last updated: 2026-12-03 16:02:45 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -8,8 +8,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Michele M. & Ross M. Annable Scholarship](https://cpcc.academicworks.com/opportunities/11354) | Varies | 12/02/2026 |
-| [James & Stella Alexander Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11337) | Varies | 12/02/2026 |
 | [American Schlafhorst Foundation Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11132) | Varies | 01/31/2027 |
 | [American Society of Highway Engineers Scholarship](https://cpcc.academicworks.com/opportunities/11584) | Varies | 01/31/2027 |
 | [Bank of America Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11407) | Varies | 01/31/2027 |
@@ -169,6 +167,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Red Wood Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11453) | Varies | N/A |
 | [Ricky Hendrick Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11406) | Varies | N/A |
 | [Bryan Bailey Pigg Memorial Scholarship](https://cpcc.academicworks.com/opportunities/11562) | Varies | N/A |
+| [Charlotte Area Hotel Association Scholarship](https://cpcc.academicworks.com/opportunities/11612) | Varies | N/A |
 
 ## CPCC-External
 
@@ -548,6 +547,13 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
+| [Carolyn Shelton Leadership Scholarship](https://ncsu.academicworks.com/opportunities/187761) | Varies | 02/15/2027 |
+| [James and Kathrine Owens Shelton Leadership Program Endowment](https://ncsu.academicworks.com/opportunities/184314) | Varies | 02/15/2027 |
+| [Jerry M. Ingram Endowment](https://ncsu.academicworks.com/opportunities/184272) | Varies | 02/15/2027 |
+| [Jordan Lumber Chancellor's Leadership Development Scholarship](https://ncsu.academicworks.com/opportunities/184162) | Varies | 02/15/2027 |
+| [Lynn W. and Faye Y. Eury Shelton Scholars Endowment](https://ncsu.academicworks.com/opportunities/184892) | Varies | 02/15/2027 |
+| [Shelton National Leadership Scholarship](https://ncsu.academicworks.com/opportunities/184795) | Varies | 02/15/2027 |
+| [Surry P. Roberts Shelton Scholarship](https://ncsu.academicworks.com/opportunities/184800) | Varies | 02/15/2027 |
 | [1976 Alumnus Accounting Scholarship](https://ncsu.academicworks.com/opportunities/187262) | Varies | 08/01/2027 |
 | [1LT Donald E. Heggan Endowed Memorial Scholarship for Veterans](https://ncsu.academicworks.com/opportunities/183633) | Varies | 08/01/2027 |
 | [A. Gordon and Patricia L. Neville Animal Science Scholarship](https://ncsu.academicworks.com/opportunities/184931) | varies | 08/01/2027 |
