@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-03 16:02:45 UTC
+Last updated: 2026-12-04 21:36:33 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -36,9 +36,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Charlotte Douglas International Airport Opportunity Scholarship](https://cpcc.academicworks.com/opportunities/11688) | Up to $10,000 over 2 years | 01/31/2027 |
 | [Charlotte Garden Club Scholarship](https://cpcc.academicworks.com/opportunities/11540) | Varies | 01/31/2027 |
 | [Charlotte Iris Society Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11191) | Varies | 01/31/2027 |
-| [Charlotte Pediatric Dentistry Scholarship](https://cpcc.academicworks.com/opportunities/11544) | Varies | 01/31/2027 |
 | [Charlotte Pipe & Foundry Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11389) | Varies | 01/31/2027 |
-| [Christopher A. Matthews Scholarship](https://cpcc.academicworks.com/opportunities/11648) | Varies | 01/31/2027 |
 | [Colonel Sam Williams Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11320) | Varies | 01/31/2027 |
 | [Crowder Construction Company Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11345) | Varies | 01/31/2027 |
 | [Cy Bahakel Family Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11210) | Varies | 01/31/2027 |
@@ -146,7 +144,12 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Jolly Good Samaritan Scholarship](https://cpcc.academicworks.com/opportunities/11765) | Varies | 01/31/2027 |
 | [Hollowell Workforce Ready Scholarship](https://cpcc.academicworks.com/opportunities/11768) | Varies | 01/31/2027 |
 | [Chick-fil-A Charlotte Scholarship](https://cpcc.academicworks.com/opportunities/11759) | Varies | 01/31/2027 |
+| [Cadmus Communications Corporation Graphics Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11780) | Varies | 01/31/2027 |
+| [Law Enforcement Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11777) | Varies | 01/31/2027 |
+| [Truliant Federal Credit Union Foundation Workforce Readiness Scholarship](https://cpcc.academicworks.com/opportunities/11774) | Varies | 01/31/2027 |
 | [Cato Corporation Opportunity Scholarship](https://cpcc.academicworks.com/opportunities/11685) | Up to $10,000 over 2 years | 02/14/2027 |
+| [Charlotte Pediatric Dentistry Scholarship](https://cpcc.academicworks.com/opportunities/11544) | Varies | N/A |
+| [Christopher A. Matthews Scholarship](https://cpcc.academicworks.com/opportunities/11648) | Varies | N/A |
 | [Pete & Marcia Sloan Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11127) | Varies | N/A |
 | [Bottle Cap Group Scholarship](https://cpcc.academicworks.com/opportunities/11711) | Varies | N/A |
 | [Mark Helms Service Learning Scholarship](https://cpcc.academicworks.com/opportunities/11660) | Varies | N/A |
@@ -168,6 +171,8 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Ricky Hendrick Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11406) | Varies | N/A |
 | [Bryan Bailey Pigg Memorial Scholarship](https://cpcc.academicworks.com/opportunities/11562) | Varies | N/A |
 | [Charlotte Area Hotel Association Scholarship](https://cpcc.academicworks.com/opportunities/11612) | Varies | N/A |
+| [Lawrence W. Crow Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11183) | Varies | N/A |
+| [NUCOR Scholarship](https://cpcc.academicworks.com/opportunities/11560) | Varies | N/A |
 
 ## CPCC-External
 
