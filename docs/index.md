@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-04 21:36:33 UTC
+Last updated: 2026-12-08 03:08:51 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -51,7 +51,6 @@ This page contains all currently live scholarships detected by the sentinel.
 | [CEENTA Angie Madigan Ophthalmic Medical Assisting Scholarship](https://cpcc.academicworks.com/opportunities/11743) | Varies | 01/31/2027 |
 | [Dickson Licensed Practical Nursing Scholarship](https://cpcc.academicworks.com/opportunities/11395) | Varies | 01/31/2027 |
 | [Don Belle Memorial Scholarship](https://cpcc.academicworks.com/opportunities/11272) | Varies | 01/31/2027 |
-| [Douglas & Marie Ann North Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11468) | Varies | 01/31/2027 |
 | [Dowd Foundation Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11128) | Varies | 01/31/2027 |
 | [Dr. Clifton Henry Hammond Memorial Scholarship](https://cpcc.academicworks.com/opportunities/11446) | Varies | 01/31/2027 |
 | [Dr. David Hunter Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11469) | Varies | 01/31/2027 |
@@ -148,8 +147,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Law Enforcement Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11777) | Varies | 01/31/2027 |
 | [Truliant Federal Credit Union Foundation Workforce Readiness Scholarship](https://cpcc.academicworks.com/opportunities/11774) | Varies | 01/31/2027 |
 | [Cato Corporation Opportunity Scholarship](https://cpcc.academicworks.com/opportunities/11685) | Up to $10,000 over 2 years | 02/14/2027 |
-| [Charlotte Pediatric Dentistry Scholarship](https://cpcc.academicworks.com/opportunities/11544) | Varies | N/A |
-| [Christopher A. Matthews Scholarship](https://cpcc.academicworks.com/opportunities/11648) | Varies | N/A |
+| [Douglas & Marie Ann North Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11468) | Varies | N/A |
 | [Pete & Marcia Sloan Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11127) | Varies | N/A |
 | [Bottle Cap Group Scholarship](https://cpcc.academicworks.com/opportunities/11711) | Varies | N/A |
 | [Mark Helms Service Learning Scholarship](https://cpcc.academicworks.com/opportunities/11660) | Varies | N/A |
@@ -171,6 +169,8 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Ricky Hendrick Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11406) | Varies | N/A |
 | [Bryan Bailey Pigg Memorial Scholarship](https://cpcc.academicworks.com/opportunities/11562) | Varies | N/A |
 | [Charlotte Area Hotel Association Scholarship](https://cpcc.academicworks.com/opportunities/11612) | Varies | N/A |
+| [Charlotte Pediatric Dentistry Scholarship](https://cpcc.academicworks.com/opportunities/11544) | Varies | N/A |
+| [Christopher A. Matthews Scholarship](https://cpcc.academicworks.com/opportunities/11648) | Varies | N/A |
 | [Lawrence W. Crow Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11183) | Varies | N/A |
 | [NUCOR Scholarship](https://cpcc.academicworks.com/opportunities/11560) | Varies | N/A |
 
@@ -739,7 +739,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Graduation & Retention Network Student Fund](https://sc.academicworks.com/opportunities/12400) | Varies | 12/04/2026 |
 | [Gamecock Veterans: Salute to Service](https://sc.academicworks.com/opportunities/12680) | $500 | 03/15/2027 |
 | [Gamecock Veterans: The John Henry Mitchell Endowment Fund for US Veterans](https://sc.academicworks.com/opportunities/13784) | $1,000.00 | 03/15/2027 |
 | [Gamecock Veterans: The W. Jerry Leake and Mary H. Eloise Leake Scholarship](https://sc.academicworks.com/opportunities/13041) | $600 | 03/15/2027 |
@@ -796,7 +795,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Global Education Office (GEO) Scholarship Application](https://vt.academicworks.com/opportunities/75713) | Varies | 12/06/2026 |
 | [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) | Varies | 12/10/2026 |
 | [The Virginia Tech Tribal Match Scholarship](https://vt.academicworks.com/opportunities/60463) | Varies | 12/31/2026 |
 | [Honors College Scholarship Application](https://vt.academicworks.com/opportunities/73429) | Varies | 01/08/2027 |
