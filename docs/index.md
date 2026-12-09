@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-08 03:08:51 UTC
+Last updated: 2026-12-09 00:17:30 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -147,7 +147,6 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Law Enforcement Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11777) | Varies | 01/31/2027 |
 | [Truliant Federal Credit Union Foundation Workforce Readiness Scholarship](https://cpcc.academicworks.com/opportunities/11774) | Varies | 01/31/2027 |
 | [Cato Corporation Opportunity Scholarship](https://cpcc.academicworks.com/opportunities/11685) | Up to $10,000 over 2 years | 02/14/2027 |
-| [Douglas & Marie Ann North Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11468) | Varies | N/A |
 | [Pete & Marcia Sloan Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11127) | Varies | N/A |
 | [Bottle Cap Group Scholarship](https://cpcc.academicworks.com/opportunities/11711) | Varies | N/A |
 | [Mark Helms Service Learning Scholarship](https://cpcc.academicworks.com/opportunities/11660) | Varies | N/A |
@@ -173,6 +172,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Christopher A. Matthews Scholarship](https://cpcc.academicworks.com/opportunities/11648) | Varies | N/A |
 | [Lawrence W. Crow Memorial Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11183) | Varies | N/A |
 | [NUCOR Scholarship](https://cpcc.academicworks.com/opportunities/11560) | Varies | N/A |
+| [Douglas & Marie Ann North Endowed Scholarship](https://cpcc.academicworks.com/opportunities/11468) | Varies | N/A |
 
 ## CPCC-External
 
