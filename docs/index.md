@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-11 06:46:41 UTC
+Last updated: 2026-12-12 06:43:54 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -345,7 +345,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [The Barbara Hood Hatch and Donald L. Hatch Endowed Scholarship](https://ecu.academicworks.com/opportunities/37214) | Varies | 01/15/2027 |
 | [The Barry and Karen Carter Endowed Scholarship](https://ecu.academicworks.com/opportunities/37347) | Varies | 01/15/2027 |
 | [The Batton-Boyette Memorial Scholarship](https://ecu.academicworks.com/opportunities/37351) | Varies | 01/15/2027 |
-| [The McMahon Distinguished Professor Scholarship to Study in Madrid and Buenos Aries](https://ecu.academicworks.com/opportunities/39040) | Varies | N/A |
+| [The Baynor-Parnell Scholarship (R)](https://ecu.academicworks.com/opportunities/37120) | Varies | 01/15/2027 |
 
 ## ECU-External
 
@@ -858,7 +858,6 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Public Service Education Institute Scholarship](https://vt.academicworks.com/opportunities/68071) | Varies | 04/15/2027 |
 | [Smithfield Foundation Scholarship](https://vt.academicworks.com/opportunities/74537) | Varies | 05/15/2027 |
 | [VT News Survey and FERPA Release](https://vt.academicworks.com/opportunities/74374) | Varies | 07/01/2027 |
-| [Lee R. and Regina Aultice Steeneck Experiential Learning Scholarship](https://vt.academicworks.com/opportunities/73580) | Varies | N/A |
 
 ## VT-External
 
