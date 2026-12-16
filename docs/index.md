@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-15 10:58:56 UTC
+Last updated: 2026-12-16 06:46:14 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -745,51 +745,53 @@ This page contains all currently live scholarships detected by the sentinel.
 | [LGBTQ+ Alumni Council Inclusive Excellence Scholarship Fund](https://sc.academicworks.com/opportunities/13245) | $500.00 | 03/15/2027 |
 | [Richard T. Greener Scholarship](https://sc.academicworks.com/opportunities/12990) | $2000 | 03/15/2027 |
 | [USC Alumni Association Legacy Scholarship](https://sc.academicworks.com/opportunities/12769) | $500 | 04/01/2027 |
+| [Donna Moss Scholarship Fund](https://sc.academicworks.com/opportunities/13717) | Varies | 04/15/2027 |
+| [Dr. & Mrs. George W. Dick - Nursing](https://sc.academicworks.com/opportunities/13719) | Varies | 04/15/2027 |
+| [Dr. Beaver's Nursing Excellence Scholarship Fund](https://sc.academicworks.com/opportunities/13721) | Varies | 04/15/2027 |
+| [Elizabeth McGowan Gross Scholarship Fund](https://sc.academicworks.com/opportunities/13723) | Varies | 04/15/2027 |
+| [Ethel Ann McClure Seideman Memorial Endowed Scholarship](https://sc.academicworks.com/opportunities/13725) | Varies | 04/15/2027 |
+| [Five Points Rotary Club Scholarship in  Nursing](https://sc.academicworks.com/opportunities/13727) | Varies | 04/15/2027 |
+| [Gilbert & Iler Mae Johnson Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13729) | Varies | 04/15/2027 |
+| [Grace Steell Hawes Scholarship Fund for Nursing](https://sc.academicworks.com/opportunities/13731) | Varies | 04/15/2027 |
+| [Helene Fuld Health Trust Scholarship](https://sc.academicworks.com/opportunities/13733) | Varies | 04/15/2027 |
+| [Hettie Hough Rickett Scholarship Fund](https://sc.academicworks.com/opportunities/13735) | Varies | 04/15/2027 |
+| [Jane Kathryn Littlejohn Endowed Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13737) | Varies | 04/15/2027 |
+| [Jowers Scholarship Fund (Nursing)](https://sc.academicworks.com/opportunities/13739) | Varies | 04/15/2027 |
+| [Judith A. and Harry Joe King Endowment Fund](https://sc.academicworks.com/opportunities/13741) | $0.00 | 04/15/2027 |
+| [Kathryn H Willard Bicentennial Nursing Scholarship](https://sc.academicworks.com/opportunities/13743) | Varies | 04/15/2027 |
+| [Mary Seymour Kittrell Scholarship Fund](https://sc.academicworks.com/opportunities/13745) | Varies | 04/15/2027 |
+| [Merle & Eunice Rish Medhurst Nursing Scholarship](https://sc.academicworks.com/opportunities/13747) | Varies | 04/15/2027 |
+| [Minier Padgette Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13749) | Varies | 04/15/2027 |
+| [Opal F. Brown Bicentennial Fellowship Fund](https://sc.academicworks.com/opportunities/13751) | Varies | 04/15/2027 |
+| [Patrician Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/13753) | Varies | 04/15/2027 |
+| [Roberta S. Dunn Nursing Endowment Fund](https://sc.academicworks.com/opportunities/13755) | Varies | 04/15/2027 |
+| [Ruth Powell Rich Memorial Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13757) | Varies | 04/15/2027 |
+| [S.C. Healthcare Assoc. J. Randal Lee Nursing Scholarship](https://sc.academicworks.com/opportunities/13759) | Varies | 04/15/2027 |
+| [Sarah Derrick Cheesman Nursing Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/13761) | Varies | 04/15/2027 |
+| [SC State Assn of Occupational Health Nurses](https://sc.academicworks.com/opportunities/13763) | Varies | 04/15/2027 |
+| [The Mary M. Morin Nursing Leadership Endowed Fellowship Fund](https://sc.academicworks.com/opportunities/13765) | Varies | 04/15/2027 |
+| [Venice Gardner Lisenby Nursing Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/13767) | Varies | 04/15/2027 |
+| [Wallace - Blount Scholarship](https://sc.academicworks.com/opportunities/13769) | Varies | 04/15/2027 |
+| [Willa Mary Rearden Black Scholarship Fund](https://sc.academicworks.com/opportunities/13771) | Varies | 04/15/2027 |
 | [Graduation & Retention Network Student Fund](https://sc.academicworks.com/opportunities/12553) | Varies | 05/07/2027 |
 | [John H. Fain Computer Science Scholarship](https://sc.academicworks.com/opportunities/13637) | Varies | 06/01/2027 |
 | [Senator John G. Blackmon Mechanical Engineering Scholarship](https://sc.academicworks.com/opportunities/13641) | Varies | 06/01/2027 |
+| [Acute Care Nurse Practitioner Scholarship Fund](https://sc.academicworks.com/opportunities/13625) | Varies | 06/01/2027 |
+| [Alpha Xi Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13623) | Varies | 06/01/2027 |
+| [Batchelor Family Endowed Fellowship Fund](https://sc.academicworks.com/opportunities/13627) | Varies | 06/01/2027 |
+| [Brenda F Weaver Memorial Scholarship Fund](https://sc.academicworks.com/opportunities/13629) | Varies | 06/01/2027 |
+| [Carol Ahern Williams Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/13631) | Varies | 06/01/2027 |
+| [Carol R Collison - Alpha Xi Scholarship Fund](https://sc.academicworks.com/opportunities/13633) | Varies | 06/01/2027 |
+| [Central Midlands Nurses Assoc. Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13635) | Varies | 06/01/2027 |
+| [Charles E. & Gwendolyn H. Windham Memorial Nursing Endowed Scholarship](https://sc.academicworks.com/opportunities/13643) | Varies | 06/01/2027 |
+| [Class of 1968 Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13645) | Varies | 06/01/2027 |
+| [Columbia Hospital School of Nursing Alumni Scholar](https://sc.academicworks.com/opportunities/13647) | Varies | 06/01/2027 |
+| [Doris M. Cole Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/13649) | Varies | 06/01/2027 |
+| [Dr. Polly Cameron Haigler Endowed Nursing Scholarship Fund](https://sc.academicworks.com/opportunities/13651) | Varies | 06/01/2027 |
+| [Earl and Barbara Huitt Lovelace Nursing Endowed Scholarship](https://sc.academicworks.com/opportunities/13655) | Varies | 06/01/2027 |
+| [Edna A. Halkyard Scholarship Fund](https://sc.academicworks.com/opportunities/13659) | Varies | 06/01/2027 |
+| [Edna M. Swartzbeck Scholarship in Nursing](https://sc.academicworks.com/opportunities/13661) | Varies | 06/01/2027 |
 | [Linda M. Summers Social Work Pioneer Fellowship](https://sc.academicworks.com/opportunities/12091) | Varies | 04/30/2030 |
-| [Fuji Photo Film, Inc. Scholarship](https://sc.academicworks.com/opportunities/20) | Varies | N/A |
-| [Miss Jamey Elizabeth Collins Junior Varsity Cheerleading Scholarship](https://sc.academicworks.com/opportunities/116) | Varies | N/A |
-| [The Chris McAndrews Delta Upsilon Memorial Scholarship](https://sc.academicworks.com/opportunities/95) | Varies | N/A |
-| [USC Memorial Scholarship](https://sc.academicworks.com/opportunities/14) | Varies | N/A |
-| [Bert Storey Out-of-State Scholarship](https://sc.academicworks.com/opportunities/924) | Varies | N/A |
-| [Engineering Faculty, Student and Alumni Award](https://sc.academicworks.com/opportunities/984) | Varies | N/A |
-| [The Robin D. Roberts Advertising Scholarship](https://sc.academicworks.com/opportunities/11708) | Varies | N/A |
-| [Duke Energy ECELS](https://sc.academicworks.com/opportunities/975) | Varies | N/A |
-| [Elauwit Integrated Information Technology Scholarship](https://sc.academicworks.com/opportunities/978) | Varies | N/A |
-| [G. Larry & Pat Wilson ECELS](https://sc.academicworks.com/opportunities/996) | Varies | N/A |
-| [John F. Gwinn Civil Engineering Scholarship](https://sc.academicworks.com/opportunities/1035) | Varies | N/A |
-| [Larry and Pat Wilson Computing Scholarship](https://sc.academicworks.com/opportunities/1044) | Varies | N/A |
-| [Lewis M. Caswell ECELS](https://sc.academicworks.com/opportunities/1050) | Varies | N/A |
-| [Russell B. Maxey Civil Engineering Scholarship](https://sc.academicworks.com/opportunities/1101) | Varies | N/A |
-| [Union Switch & Signal Scholarship](https://sc.academicworks.com/opportunities/1131) | Varies | N/A |
-| [Vlahoplus Engineering Honors Scholarship](https://sc.academicworks.com/opportunities/1140) | Varies | N/A |
-| [W.O. Blackstone Mechanical Engineering Scholarship](https://sc.academicworks.com/opportunities/1146) | Varies | N/A |
-| [William A Fox III Civil Engineering ECELS Scholarship](https://sc.academicworks.com/opportunities/1152) | Varies | N/A |
-| [4% Proviso](https://sc.academicworks.com/opportunities/2832) | Varies | N/A |
-| [Augusta Baker's Dozen](https://sc.academicworks.com/opportunities/2169) | Varies | N/A |
-| [C. Tom Sutherland Scholarship Fund](https://sc.academicworks.com/opportunities/2172) | Varies | N/A |
-| [Chuck Curran CLIS Student Fund for Professional Dev. Opportu](https://sc.academicworks.com/opportunities/2196) | Varies | N/A |
-| [College of Library & Information Science Schol. Fund](https://sc.academicworks.com/opportunities/2232) | Varies | N/A |
-| [Cook Evans Kaminski Fellowship Fund](https://sc.academicworks.com/opportunities/2193) | Varies | N/A |
-| [Dr. John N. and Jane K. Olsgaard Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/2178) | Varies | N/A |
-| [Elizabeth M. Tyson Memorial Scholarship Fund](https://sc.academicworks.com/opportunities/2184) | Varies | N/A |
-| [Fred W. Roper Silver Anniversary Scholarship Fund](https://sc.academicworks.com/opportunities/2181) | Varies | N/A |
-| [H. W. Wilson Scholarship](https://sc.academicworks.com/opportunities/2223) | Varies | N/A |
-| [Lenora Price Bicentennial Fellowship](https://sc.academicworks.com/opportunities/2199) | Varies | N/A |
-| [Library and Information Science Scholarship for Services to Special Education Students](https://sc.academicworks.com/opportunities/2190) | Varies | N/A |
-| [Margaret Ehrhardt Scholarship in Celebration SCASL](https://sc.academicworks.com/opportunities/2208) | Varies | N/A |
-| [Margaret Jackson Bundy Bicentennial Fellowship](https://sc.academicworks.com/opportunities/2211) | Varies | N/A |
-| [Martha Jane Zachert Scholarship Fund](https://sc.academicworks.com/opportunities/2175) | Varies | N/A |
-| [SC Center Children's Books & Literacy Training Childcare Pro](https://sc.academicworks.com/opportunities/2202) | Varies | N/A |
-| [SLIS Doctoral Student Research Support Endowment Fund](https://sc.academicworks.com/opportunities/2217) | Varies | N/A |
-| [Albert C. Todd III Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1176) | Varies | N/A |
-| [Andrew J. Savage Scholarship Endowment Fund](https://sc.academicworks.com/opportunities/1179) | Varies | N/A |
-| [Annabell B Brown Scholarship Fund](https://sc.academicworks.com/opportunities/1182) | Varies | N/A |
-| [Anne D. and James B. Morrison Law Scholarship Fund](https://sc.academicworks.com/opportunities/1185) | Varies | N/A |
-| [Annette and Stephen Francis Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1740) | Varies | N/A |
-| [Anonymous Donor 50 Endowed Scholarship Fund](https://sc.academicworks.com/opportunities/1188) | Varies | N/A |
 
 ## VT
 
@@ -798,6 +800,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [The Virginia Tech Tribal Match Scholarship](https://vt.academicworks.com/opportunities/60463) | Varies | 12/31/2026 |
 | [Honors College Scholarship Application](https://vt.academicworks.com/opportunities/73429) | Varies | 01/08/2027 |
 | [Pamplin Leadership Award](https://vt.academicworks.com/opportunities/73725) | Varies | 01/08/2027 |
+| [Pamplin Scholars Program](https://vt.academicworks.com/opportunities/72373) | Varies | 01/08/2027 |
 | [IMPACT Scholarships (Inclusion improving Medicine, Patient outcomes And Community health with Talent)](https://vt.academicworks.com/opportunities/72037) | Varies | 01/15/2027 |
 | [Adam Ward '11 Memorial Scholarship](https://vt.academicworks.com/opportunities/74830) | Varies | 01/22/2027 |
 | [Alie Reichling Memorial Scholarship](https://vt.academicworks.com/opportunities/70276) | Varies | 01/22/2027 |
