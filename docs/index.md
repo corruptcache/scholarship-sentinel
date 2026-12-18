@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-17 18:36:45 UTC
+Last updated: 2026-12-18 18:20:53 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
