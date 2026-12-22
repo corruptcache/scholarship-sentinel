@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-21 21:49:34 UTC
+Last updated: 2026-12-22 20:00:44 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -744,6 +744,9 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Gamecock Veterans: The W. Jerry Leake and Mary H. Eloise Leake Scholarship](https://sc.academicworks.com/opportunities/13041) | $600 | 03/15/2027 |
 | [LGBTQ+ Alumni Council Inclusive Excellence Scholarship Fund](https://sc.academicworks.com/opportunities/13245) | $500.00 | 03/15/2027 |
 | [Richard T. Greener Scholarship](https://sc.academicworks.com/opportunities/12990) | $2000 | 03/15/2027 |
+| [Henry M. Rotherberg Scholarship](https://sc.academicworks.com/opportunities/13782) | varies | 03/30/2027 |
+| [Larry and Pat Wilson Scholarship](https://sc.academicworks.com/opportunities/13779) | varies | 03/30/2027 |
+| [M. Bert Storey Scholarship Fund](https://sc.academicworks.com/opportunities/13776) | varies | 03/30/2027 |
 | [USC Alumni Association Legacy Scholarship](https://sc.academicworks.com/opportunities/12769) | $500 | 04/01/2027 |
 | [Donna Moss Scholarship Fund](https://sc.academicworks.com/opportunities/13717) | Varies | 04/15/2027 |
 | [Dr. & Mrs. George W. Dick - Nursing](https://sc.academicworks.com/opportunities/13719) | Varies | 04/15/2027 |
@@ -791,6 +794,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Earl and Barbara Huitt Lovelace Nursing Endowed Scholarship](https://sc.academicworks.com/opportunities/13655) | Varies | 06/01/2027 |
 | [Edna A. Halkyard Scholarship Fund](https://sc.academicworks.com/opportunities/13659) | Varies | 06/01/2027 |
 | [Edna M. Swartzbeck Scholarship in Nursing](https://sc.academicworks.com/opportunities/13661) | Varies | 06/01/2027 |
+| [Barbara Hickman Whye Inclusion, Innovation, and Impact Scholarship](https://sc.academicworks.com/opportunities/13036) | Varies | 06/01/2027 |
 | [Linda M. Summers Social Work Pioneer Fellowship](https://sc.academicworks.com/opportunities/12091) | Varies | 04/30/2030 |
 
 ## VT
