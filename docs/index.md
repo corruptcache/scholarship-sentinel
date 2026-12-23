@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-22 20:00:44 UTC
+Last updated: 2026-12-23 19:42:07 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -178,7 +178,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Lift Up Carolinas (formerly Assistance League of Charlotte)](https://cpcc.academicworks.com/opportunities/11185) | Varies | 12/22/2026 |
 | [PCEA of America, Inc.](https://cpcc.academicworks.com/opportunities/11507) | Varies | 01/31/2027 |
 | [Automotive Aftermarket Scholarships](https://cpcc.academicworks.com/opportunities/11228) | Varies | 01/31/2027 |
 | [Garden Club of Weddington Scholarship](https://cpcc.academicworks.com/opportunities/11294) | Varies | 01/31/2027 |
