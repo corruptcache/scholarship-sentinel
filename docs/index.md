@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-30 23:45:15 UTC
+Last updated: 2026-12-31 20:40:49 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -365,7 +365,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [International Programs Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/43621) | Varies | 12/30/2026 |
 | [Ralph Kaul Fund in Applied Economics](https://fsu.academicworks.com/opportunities/35301) | Varies | 12/31/2026 |
 | [A. Pauline "Polly" Shelley Endowment - Summer Application](https://fsu.academicworks.com/opportunities/43208) | Varies | 02/01/2027 |
 | [Beverly Health and Rehabilitation Services, Inc. Teaching Nursing Home Fund - Summer Application](https://fsu.academicworks.com/opportunities/42880) | Varies | 02/01/2027 |
@@ -416,6 +415,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Wylie and Robyn Green Scholarship in Nursing - Summer Application](https://fsu.academicworks.com/opportunities/40996) | Varies | 02/01/2027 |
 | [Marvin B. Overby Memorial Scholarship](https://fsu.academicworks.com/opportunities/43455) | Varies | 02/15/2027 |
 | [Carl and JoAnn Blackwell Scholarship Fund for International Studies](https://fsu.academicworks.com/opportunities/41171) | Varies | 02/26/2027 |
+| [Reubin O'D. and Donna Lou Askew Scholarship Fund for International Studies](https://fsu.academicworks.com/opportunities/44641) | Varies | 02/26/2027 |
 | [Ralph Kaul Fund in Applied Economics](https://fsu.academicworks.com/opportunities/35390) | Varies | 04/03/2027 |
 
 ## Fay Tech
