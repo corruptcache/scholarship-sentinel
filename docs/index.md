@@ -1,6 +1,6 @@
 # Scholarship Sentinel - Live Catalog
 
-Last updated: 2026-12-31 20:40:49 UTC
+Last updated: 2027-01-01 21:00:19 UTC
 
 This page contains all currently live scholarships detected by the sentinel.
 
@@ -345,6 +345,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [The Barry and Karen Carter Endowed Scholarship](https://ecu.academicworks.com/opportunities/37347) | Varies | 01/15/2027 |
 | [The Batton-Boyette Memorial Scholarship](https://ecu.academicworks.com/opportunities/37351) | Varies | 01/15/2027 |
 | [The Baynor-Parnell Scholarship (R)](https://ecu.academicworks.com/opportunities/37120) | Varies | 01/15/2027 |
+| [The Alpha Kappa Alpha Sorority Theta Alpha Chapter Scholarship Endowment](https://ecu.academicworks.com/opportunities/36753) | Varies | 01/15/2027 |
 
 ## ECU-External
 
@@ -365,7 +366,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [Ralph Kaul Fund in Applied Economics](https://fsu.academicworks.com/opportunities/35301) | Varies | 12/31/2026 |
 | [A. Pauline "Polly" Shelley Endowment - Summer Application](https://fsu.academicworks.com/opportunities/43208) | Varies | 02/01/2027 |
 | [Beverly Health and Rehabilitation Services, Inc. Teaching Nursing Home Fund - Summer Application](https://fsu.academicworks.com/opportunities/42880) | Varies | 02/01/2027 |
 | [Carol McCormick Endowed Fund - Summer Application](https://fsu.academicworks.com/opportunities/40906) | Varies | 02/01/2027 |
@@ -413,6 +413,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [V. B. Culpepper Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/41120) | Varies | 02/01/2027 |
 | [Winter Haven Hospital Foundation Nursing Scholarship - Summer Application](https://fsu.academicworks.com/opportunities/41569) | $6,500 | 02/01/2027 |
 | [Wylie and Robyn Green Scholarship in Nursing - Summer Application](https://fsu.academicworks.com/opportunities/40996) | Varies | 02/01/2027 |
+| [Lance Christopher Mercy Memorial Scholarship](https://fsu.academicworks.com/opportunities/40824) | Varies | 02/01/2027 |
 | [Marvin B. Overby Memorial Scholarship](https://fsu.academicworks.com/opportunities/43455) | Varies | 02/15/2027 |
 | [Carl and JoAnn Blackwell Scholarship Fund for International Studies](https://fsu.academicworks.com/opportunities/41171) | Varies | 02/26/2027 |
 | [Reubin O'D. and Donna Lou Askew Scholarship Fund for International Studies](https://fsu.academicworks.com/opportunities/44641) | Varies | 02/26/2027 |
@@ -639,7 +640,6 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Marcyliena Morgan Student Fund](https://sfsu.academicworks.com/opportunities/23911) | $500 to $1,000 | 03/19/2027 |
 | [Graduate Equity Fellowship Program](https://sfsu.academicworks.com/opportunities/23756) | Up to $3,500 Masters; $5,000 Doctoral | 05/21/2027 |
 | [Ginwala Family Music Endowment Fund](https://sfsu.academicworks.com/opportunities/23536) | Varies | N/A |
-| [Pone Forgivable Loan/Scholarship](https://sfsu.academicworks.com/opportunities/22647) | varies | N/A |
 | [Robert L. Liu Family Endowment:French Language and Culture Proficiency Award](https://sfsu.academicworks.com/opportunities/23275) | $750.00 | N/A |
 | [Hilda Taba Scholarship](https://sfsu.academicworks.com/opportunities/1579) | $500.00 | N/A |
 | [Asian American Studies Scholarship Fund](https://sfsu.academicworks.com/opportunities/3490) | up to $2,000 | N/A |
@@ -669,6 +669,7 @@ This page contains all currently live scholarships detected by the sentinel.
 | [Jeff Clavin Memorial Scholarship](https://sfsu.academicworks.com/opportunities/7848) | Varies | N/A |
 | [SKAL International Scholarship](https://sfsu.academicworks.com/opportunities/8348) | $1,000.00 | N/A |
 | [Kimball L. Hamberger Scholarship](https://sfsu.academicworks.com/opportunities/8233) | $300.00 | N/A |
+| [Shenson Foundation Award](https://sfsu.academicworks.com/opportunities/8115) | up to $1500 | N/A |
 
 ## SFSU-External
 
@@ -738,6 +739,27 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
+| [Alfred G. Smith Scholarship Fund](https://sc.academicworks.com/opportunities/12554) | $0.00 | 03/01/2027 |
+| [Bennett Family Scholarship Fund](https://sc.academicworks.com/opportunities/12475) | $0.00 | 03/01/2027 |
+| [C. Russell Hill Scholarship](https://sc.academicworks.com/opportunities/12474) | $0.00 | 03/01/2027 |
+| [C. Wayne Partin Scholarship Endowment Fund](https://sc.academicworks.com/opportunities/12812) | $0.00 | 03/01/2027 |
+| [Charles S. Way, Jr. Endowed Scholarship  Fund](https://sc.academicworks.com/opportunities/12589) | $0.00 | 03/01/2027 |
+| [Frank T. Meeks, Delta Sigma Pi Scholarship](https://sc.academicworks.com/opportunities/12608) | $0.00 | 03/01/2027 |
+| [Gettis and Mary Vin Wood Scholarship Fund](https://sc.academicworks.com/opportunities/12617) | $0.00 | 03/01/2027 |
+| [J. Harvey Atwill III Memorial Award](https://sc.academicworks.com/opportunities/12591) | $0.00 | 03/01/2027 |
+| [James C. Horne Memorial Scholarship](https://sc.academicworks.com/opportunities/12573) | $0.00 | 03/01/2027 |
+| [Jane E. and William R. Bruce Scholarship Fund](https://sc.academicworks.com/opportunities/12610) | $0.00 | 03/01/2027 |
+| [Margaret N. & Irvine T. Welling Jr. Scholarship Fund](https://sc.academicworks.com/opportunities/12600) | $0.00 | 03/01/2027 |
+| [Mary M. Kennemur Endowed Fund](https://sc.academicworks.com/opportunities/12540) | $0.00 | 03/01/2027 |
+| [Michael J. Mungo Business Scholarship Endowment Fund](https://sc.academicworks.com/opportunities/12814) | $0.00 | 03/01/2027 |
+| [Nancy and Paul Goldsmith Scholarship](https://sc.academicworks.com/opportunities/13051) | $0.00 | 03/01/2027 |
+| [Peggy F. McDougald Scholarship in the College of BA](https://sc.academicworks.com/opportunities/12523) | $0.00 | 03/01/2027 |
+| [Peggy Harvell Bunting Scholarship](https://sc.academicworks.com/opportunities/12878) | $0.00 | 03/01/2027 |
+| [Samuel M. Derrick Scholarship](https://sc.academicworks.com/opportunities/12594) | $0.00 | 03/01/2027 |
+| [Thomas J. Robertson Scholarship Fund](https://sc.academicworks.com/opportunities/12607) | $0.00 | 03/01/2027 |
+| [Thomas P. Knox, Jr. Scholarship](https://sc.academicworks.com/opportunities/12992) | $0.00 | 03/01/2027 |
+| [Walton H. Greever, Jr. Scholarship](https://sc.academicworks.com/opportunities/12852) | $0.00 | 03/01/2027 |
+| [William L. & Nancy C. Otis Scholarship](https://sc.academicworks.com/opportunities/12521) | $0.00 | 03/01/2027 |
 | [Gamecock Veterans: Salute to Service](https://sc.academicworks.com/opportunities/12680) | $500 | 03/15/2027 |
 | [Gamecock Veterans: The John Henry Mitchell Endowment Fund for US Veterans](https://sc.academicworks.com/opportunities/13784) | $1,000.00 | 03/15/2027 |
 | [Gamecock Veterans: The W. Jerry Leake and Mary H. Eloise Leake Scholarship](https://sc.academicworks.com/opportunities/13041) | $600 | 03/15/2027 |
@@ -800,7 +822,6 @@ This page contains all currently live scholarships detected by the sentinel.
 
 | Name | Amount | Deadline |
 |------|--------|----------|
-| [The Virginia Tech Tribal Match Scholarship](https://vt.academicworks.com/opportunities/60463) | Varies | 12/31/2026 |
 | [Honors College Scholarship Application](https://vt.academicworks.com/opportunities/73429) | Varies | 01/08/2027 |
 | [Pamplin Leadership Award](https://vt.academicworks.com/opportunities/73725) | Varies | 01/08/2027 |
 | [Pamplin Scholars Program](https://vt.academicworks.com/opportunities/72373) | Varies | 01/08/2027 |
